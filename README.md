@@ -1,77 +1,75 @@
 <div align="center">
   <h1>Mohammad Fahad</h1>
-  <p><b>AI-Native SaaS Product Delivery</b></p>
-  <p>Product Thinking · AI-Agent Orchestration · Full-Stack Delivery · Production Readiness</p>
-  <p>Dhaka, Bangladesh · Working with international teams</p>
+  <p><b>Full-Stack Product Engineer</b></p>
+  <p>Multi-tenant SaaS · AI-powered features · Secure-by-design delivery</p>
+  <p>Next.js · TypeScript · PostgreSQL · Supabase</p>
+  <p>Dhaka, Bangladesh · Remote · Working with international teams</p>
 </div>
 
 <div align="center">
   <a href="https://portfolio-of-mohammadfahad.netlify.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/mohammad--fahad">LinkedIn</a> ·
-  <a href="https://github.com/mohammad-fahad">GitHub</a>
+  <a href="https://www.tryeduflow.com">EduFlow</a> ·
+  <a href="mailto:mail.mohammadfahad@gmail.com">Email</a>
 </div>
 
 ---
 
-## What I Do
+## About
 
-I help founders and small teams turn product requirements, prototypes, and AI-generated code into working software that can be tested, shipped, and maintained.
+I design, build and ship SaaS products end to end: data model, authorization, UI, deployment and handover. I am the founder and lead engineer of **EduFlow**, a multi-tenant School and Madrasa management platform for Bangladesh.
 
-I use AI coding agents as implementation accelerators. My role is to clarify the business problem, shape the product and technical approach, coordinate implementation, review decisions, verify acceptance criteria, and manage delivery through handover.
+I use AI coding tools every day. I stay accountable for what ships: the architecture, the review, the tests, and the security of the result.
 
-I am not selling code generation. I focus on getting the right software outcome delivered.
+**Open to:** remote full-time roles, contract engineering, and fixed-scope project work.
 
-## Services
+## What I can help with
 
-- **AI-assisted SaaS product delivery** — MVPs, product features, and iterative development.
-- **AI-built product rescue** — assess, debug, stabilize, test, and prepare existing applications for release.
-- **API and workflow integration** — connect business systems, services, webhooks, and data flows.
-- **Business applications and ERP workflows** — multi-tenant systems, role-based access, operational dashboards, and internal tools.
-- **Release readiness and handover** — acceptance criteria, verification, documentation, and deployment coordination.
+- **Multi-tenant SaaS engineering** — tenant isolation, role-based access control, authentication and authorization, PostgreSQL schema design, row-level security.
+- **Rescue and hardening of AI-built apps** — assess, fix, add tests, secure, deploy and hand over prototypes that work in a demo but not in production.
+- **AI features with guardrails** — one well-scoped LLM feature at a time, with evaluation, cost limits, logging and human approval where it matters (Gemini API experience).
+- **API and workflow integration** — webhooks, payment and messaging integrations, data imports, device integrations.
 
-Engagements start with a clearly scoped milestone. I communicate assumptions, risks, progress, and what has actually been verified.
+Work starts with a clearly scoped milestone. I state my assumptions, the risks, and what has actually been verified.
 
-## Selected Product Experience
+## Selected work
 
-### EduFlow — Multi-tenant Education ERP/SaaS
-Founder-led product development for an institution operations platform covering academic, admissions, communication, and accounting workflows.
+### EduFlow — multi-tenant education ERP/SaaS (founder and lead engineer)
+Platform for schools, Qawmi and Alia madrasas, and other institutions: academics and examinations, students and staff, fees and accounts, attendance and biometric integration, parent and student portals, question-paper generation, document printing.
 
-- Product requirements and workflow design across multiple institution types.
-- Multi-tenant architecture, role-based access control, and tenant-aware data boundaries.
-- AI-assisted implementation orchestration, technical review, testing, and release coordination.
-- Stack: Next.js, TypeScript, Prisma, PostgreSQL, Supabase, and Vercel.
+- Multi-tenant architecture with institution-level data isolation and role-based access.
+- Bangla-first product design for Bangladeshi institutions.
+- Stack: Next.js, TypeScript, Prisma, PostgreSQL, Supabase, Vercel.
+- Status: in active development and preparing for launch with its first institutions. The repository is private; I am happy to walk through the architecture on a call.
 
-EduFlow is an ongoing product. I distinguish implemented capabilities from commercial outcomes; I do not claim customer traction or ROI without evidence.
+### BeWeddy — US product team
+Frontend and product work on a wedding-planning platform in a Next.js/Nx monorepo, collaborating with a distributed team.
 
-### BeWeddy — US Product Team
-Worked with a US-based product team on a wedding-planning platform, including frontend development in a Next.js/Nx environment and collaboration across a distributed team.
+### Vertis Digital — Singapore product team
+Frontend implementation and responsive UI work on a healthcare platform.
 
-### Vertis Digital — Singapore Product Team
-Worked on a healthcare platform, contributing frontend implementation and responsive user-interface work.
+### Aditya Birla Capital — enterprise web platform
+[State your exact role and scope here.] Project: migration of 22 product websites onto a unified Sitecore Headless platform; the published case study reports an 80% performance improvement.
 
-### Aditya Birla Capital — Enterprise Web Platform
-Project experience involving migration of 22 product websites into a unified Sitecore Headless ecosystem. The published project case study reports an 80% performance improvement and 12-second faster page loading.
+## How I work
 
-## Delivery Approach
+1. Understand the business outcome and the existing product.
+2. Agree on scope, acceptance criteria, and milestones.
+3. Build in small increments, with AI assistance where it helps.
+4. Review every change, test critical workflows, and check authorization paths explicitly.
+5. Hand over documented work with known limitations stated plainly.
 
-1. Understand the business outcome and existing product.
-2. Define scope, acceptance criteria, constraints, and milestones.
-3. Select the appropriate stack and orchestrate AI-assisted implementation.
-4. Review changes and verify critical workflows with tests and practical checks.
-5. Deliver documented work, known limitations, and a clear handover.
+## Tech
 
-AI accelerates execution; it does not replace verification, communication, or accountability.
-
-## Core Technology
-
-**Product engineering:** Next.js, React, TypeScript, Node.js  
+**Product engineering:** Next.js, React, TypeScript, Node.js, Tailwind CSS  
 **Data and backend:** PostgreSQL, Prisma, Supabase, REST APIs, webhooks  
-**SaaS foundations:** Multi-tenancy, RBAC, authentication, authorization, database architecture  
-**Delivery:** GitHub, automated testing, CI/CD, Vercel, AI coding-agent workflows
+**SaaS foundations:** multi-tenancy, RBAC, authentication, authorization, database design  
+**AI:** Gemini API integration, AI-assisted development workflows  
+**Delivery:** GitHub, CI/CD, Vercel  
+**Also worked with:** React Native, Angular, MongoDB, Go
 
 ## Contact
 
-- Portfolio: https://portfolio-of-mohammadfahad.netlify.app
 - Email: mail.mohammadfahad@gmail.com
 - LinkedIn: https://www.linkedin.com/in/mohammad--fahad
-- GitHub: https://github.com/mohammad-fahad
+- Portfolio: https://portfolio-of-mohammadfahad.netlify.app
